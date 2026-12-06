@@ -7,7 +7,7 @@
 # About Me
 
 ## Who Am I?
-- Someone who knows fuck all about code
+- Someone who is addicted to find out the fastest way to get something done, apart from that I normally just do stuff relating to GTA V, such as modkit liveries etc 🤷‍♂️
 
 ## Tools & Technologies I use
 
