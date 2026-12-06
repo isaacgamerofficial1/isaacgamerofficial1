@@ -1,8 +1,8 @@
 # Isaac
 
-![GitHub Stars](https://img.shields.io/github/stars/DaRealFrost?style=flat&logo=github&color=3366ff)
-![GitHub Followers](https://img.shields.io/github/followers/DaRealFrost?style=flat&logo=github&color=3366ff)
-![GitHub Sponsors](https://img.shields.io/github/sponsors/DaRealFrost?color=3366ff&logo=github&style=flat)
+![GitHub Stars](https://img.shields.io/github/stars/isaacgamerofficial1?style=flat&logo=github&color=3366ff)
+![GitHub Followers](https://img.shields.io/github/followers/isaacgamerofficial1?style=flat&logo=github&color=3366ff)
+![GitHub Sponsors](https://img.shields.io/github/sponsors/isaacgamerofficial1?color=3366ff&logo=github&style=flat)
 
 # About Me
 
